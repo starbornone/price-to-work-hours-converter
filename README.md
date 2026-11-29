@@ -71,7 +71,7 @@ npm test
 npm run lint
 ```
 
-CI runs the same checks on pushes and pull requests to `main`.
+Run the tests and lint locally before pushing code.
 
 ## Roadmap
 
